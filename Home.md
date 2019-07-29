@@ -11,4 +11,8 @@ Status bar display completed.
 Make layout (Map scrollable status, Map type, cadastral map, clear) Button.
 
 ### 2019 / 07 / 26  
-To apply using the Layout Button.
+Apply function to layout button.
+
+### 2019 / 07 / 29  
+drawing & clear polyline, To modify according to marker yaw values(180+yaw value if the value is negative(360degree).
+Use the GCS arm,take-off,land button to automatically launch drones from takeoff to landing.
