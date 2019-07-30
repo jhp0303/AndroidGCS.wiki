@@ -16,3 +16,7 @@ Apply function to layout button.
 ### 2019 / 07 / 29  
 drawing & clear polyline, To modify according to marker yaw values(180+yaw value if the value is negative(360degree).  
 Use the GCS arm,take-off,land button to automatically launch drones from takeoff to landing.
+
+### 2019 / 07 / 30  
+Make Status Bar Transparent.
+Failed Pressing the ARM button to make the warning window open.
