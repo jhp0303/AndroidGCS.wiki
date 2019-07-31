@@ -20,3 +20,8 @@ Use the GCS arm,take-off,land button to automatically launch drones from takeoff
 ### 2019 / 07 / 30  
 Make Status Bar Transparent.  
 Failed Pressing the ARM button to make the warning window open.
+
+### 2019 / 07 / 31  
+When the window opens, the callback part becomes a problem, so the function is removed and called as a function name.  
+Change the strange yaw value to the correct yaw in markers setAngle.  
+Move the drone to the coordinates taken after converting to Guide Mode in Long Clicks.
