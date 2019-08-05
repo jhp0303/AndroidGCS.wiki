@@ -25,3 +25,6 @@ Failed Pressing the ARM button to make the warning window open.
 When the window opens, the callback part becomes a problem, so the function is removed and called as a function name.  
 Change the strange yaw value to the correct yaw in markers setAngle.  
 Move the drone to the coordinates taken after converting to Guide Mode in Long Clicks.
+
+### 2019 / 08 / 05  
+Create a take-off altitude button and set the take-off altitude (No experiment yet).
