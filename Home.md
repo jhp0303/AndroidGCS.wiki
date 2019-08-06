@@ -45,3 +45,8 @@ Move the drone to the coordinates taken after converting to Guide Mode in Long C
 Create a take-off altitude button and set the take-off altitude (No experiment yet).  
 Add RecyclerView.
 ```
+
+### 2019 / 08 / 06
+```
+Send current event as message using recieclerview.
+```
