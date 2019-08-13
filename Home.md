@@ -51,9 +51,10 @@ Add RecyclerView.
 Send current event as message using recieclerview.
 ```
 
------------------------------------------------
+***
+2019 / 08 / 07 ~ 2019 / 08 / 11
 Reported ultra-light flight unit instructor certificate test.
------------------------------------------------
+***
 
 ### 2019 / 08 / 13
 ```
