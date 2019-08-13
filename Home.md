@@ -53,7 +53,7 @@ Send current event as message using recieclerview.
 
 ***
 2019 / 08 / 07 ~ 2019 / 08 / 11
-Reported ultra-light flight unit instructor certificate test.
+Ultra Light Aircraft Instructor Course take an examination.
 ***
 
 ### 2019 / 08 / 13
