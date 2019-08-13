@@ -58,5 +58,6 @@ Reported ultra-light flight unit instructor certificate test.
 
 ### 2019 / 08 / 13
 ```
-Delete one message every 5 seconds and Delete 4th or more message when the message in the recyclerview goes over three.
+Delete one message every 5 seconds and Delete 4th or more message when the message in the recyclerview goes over three.  
+Set the take-off altitude button up and down.
 ```
