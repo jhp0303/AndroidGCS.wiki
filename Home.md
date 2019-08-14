@@ -1,8 +1,5 @@
 # Welcome to the AndroidGCS wiki!
 
-```
-tprtm
-```
 
 ### 2019 / 07 / 23  
 ```
