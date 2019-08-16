@@ -67,8 +67,7 @@ Ultra Light Aircraft Instructor Course take an examination.
 ```
 · Interval Watch Almost Complete.
 ```
-
-### 2019 / 08 / 15
-```
-· National Liberation Day.
-```
+***
+2019 / 08 / 15  
+National Liberation Day.
+***
