@@ -53,7 +53,7 @@
 ```
 
 ***
-2019 / 08 / 07 ~ 2019 / 08 / 11
+2019 / 08 / 07 ~ 2019 / 08 / 11  
 Ultra Light Aircraft Instructor Course take an examination.
 ***
 
