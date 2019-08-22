@@ -77,3 +77,13 @@ National Liberation Day.
 ```
 Markers each of the four points of a rectangle.
 ```
+
+***
+### 2019 / 08 / 20 ~ 2019 / 08 / 21
+I got food poisoning and took a rest.
+***
+
+### 2019 / 08 / 22
+```
+Divide altitude into relative and absolute altitudes. (Altitude.java, ArduPilot.java changes)
+```
