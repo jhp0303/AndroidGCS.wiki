@@ -86,4 +86,10 @@ I got food poisoning and took a rest.
 ### 2019 / 08 / 22
 ```
 Divide altitude into relative and absolute altitudes. (Altitude.java, ArduPilot.java changes)
+I tried to do something but failed.
+```
+
+### 2019 / 08 / 23
+```
+Draw a square(painted area) and draw a path in it.
 ```
