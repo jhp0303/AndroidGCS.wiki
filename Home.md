@@ -91,5 +91,6 @@ I tried to do something but failed.
 
 ### 2019 / 08 / 23
 ```
+If clicked clear button, deletes markers, paths, and rectangles.
 Draw a square(painted area) and draw a path in it.
 ```
