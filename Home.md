@@ -94,3 +94,8 @@ I tried to do something but failed.
 If clicked clear button, deletes markers, paths, and rectangles.
 Draw a square(painted area) and draw a path in it.
 ```
+
+### 2019 / 08 / 28
+```
+Set up the mission, add the mission, and change the MissionSent button to the MissionSent and perform the mission.
+```
