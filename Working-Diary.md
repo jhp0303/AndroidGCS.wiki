@@ -1,4 +1,4 @@
-# Welcome to the AndroidGCS wiki!
+# This is where the order of development is.
 
 
 ### 2019 / 07 / 23  
